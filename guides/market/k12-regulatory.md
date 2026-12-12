@@ -28,8 +28,10 @@ Start with the checklist, then read the section behind any item you cannot yet t
 |---|---|---|
 | April 22, 2026 (passed) | Compliance deadline for most operators under the amended COPPA Rule | [Federal Register](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule) |
 | July 1, 2026 (passed) | Ohio districts and schools had to adopt an AI-use policy | [ORC 3301.24](https://codes.ohio.gov/ohio-revised-code/section-3301.24) |
+| January 1, 2027 | New York's S9051-B limits AI companion features for minors; California's AB 1159 bars training AI on K-12 student data (secondary source) | [S9051-B](https://www.nysenate.gov/legislation/bills/2025/S9051); [Venable](https://www.venable.com/insights/publications/2026/10/california-ab-1159-expands-student-data-privacy) |
 | April 26, 2027 | ADA Title II web rule applies to public entities with a population of 50,000 or more | [Interim final rule](https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) |
 | June 30, 2027 | North Carolina public school units must adopt AI-use policies | [S.L. 2026-41](https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-41.pdf) |
+| July 1, 2027 | Florida districts and charter schools must amend their internet safety policies to cover AI | [Rule 6A-1.0957](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957) |
 | April 26, 2028 | ADA Title II web rule applies to smaller public entities and special district governments | Interim final rule, above |
 | August 1, 2028 | Tennessee teachers in grades 6–12 must have completed an approved AI course | [Public Chapter 1056](https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0545&GA=114) |
 
@@ -91,7 +93,7 @@ Most states have their own student privacy laws, and many are stricter than FERP
 
 | State and law | Main requirements |
 |---|---|
-| California: SOPIPA, [Bus. & Prof. Code 22584](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22584) | No targeted advertising and no profiles built for non-educational purposes; no sale of student data; reasonable security; deletion at the school's request |
+| California: SOPIPA, [Bus. & Prof. Code 22584](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22584) | No targeted advertising and no profiles built for non-educational purposes; no sale of student data; reasonable security; deletion at the school's request. AB 1159, signed in September 2026, adds a bar on using student data to train AI, from January 1, 2027 ([Venable](https://www.venable.com/insights/publications/2026/10/california-ab-1159-expands-student-data-privacy), secondary; statute not read) |
 | New York: [Education Law 2-d](https://www.nysenate.gov/legislation/laws/EDN/2-D) | Every contract with a vendor that receives student data must include a data security and privacy plan; each school publishes a parents' bill of rights for data privacy and security on its website and includes it with every such contract; parents can file complaints about possible breaches |
 | Colorado: [Student Data Transparency and Security Act](https://www.cde.state.co.us/dataprivacyandsecurity) | Transparency about the data elements vendors collect; no targeted advertising; breach notification |
 | Illinois: SOPPA, [105 ILCS 85](https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3806&ChapterID=17) | A written agreement between school and vendor before data sharing; schools must post a list of vendors, a copy of each written agreement, and a list of breaches; a vendor must notify the school within 30 calendar days of determining that a breach occurred |
@@ -123,6 +125,8 @@ Which date applies depends on the population of the jurisdiction the district se
 
 **Voluntary Product Accessibility Template (VPAT).** During procurement, many districts and states require a completed VPAT, which documents how your product conforms to accessibility standards.
 
+**State law can make accessibility the vendor's liability.** Maryland's [Educ. § 7-910](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=7-910&enactments=false) requires K-12 bids to ask for an accessibility conformance report and contracts to make the vendor indemnify the school system; the vendor must fix a non-conforming tool at its own expense. The section does not apply to AI tools that support student learning from the 2025–26 through the 2027–28 school year (§ 7-910(a-1)). See [vendor review readiness](../selling/vendor-review-readiness.md).
+
 ## AI-specific federal guidance
 
 We found no federal statute specific to AI in schools as of October 2026. Two Department of Education actions affect how districts may spend federal money on AI:
@@ -134,7 +138,7 @@ Many states and districts publish their own AI guidance; check the state where y
 
 ## State AI requirements
 
-Some states have turned AI guidance into law. In SETDA's [2026 State EdTech Trends Report](https://www.setda.org/priorities/state-trends/), 23% of state agency respondents said their state's AI guidance is now required by law, up from 4% in 2024 ([field note](../../sources/notes/2026-10-30-setda-state-edtech-trends-2026.md)). Three examples, checked at the source on November 11, 2026:
+Some states have turned AI guidance into law. In SETDA's [2026 State EdTech Trends Report](https://www.setda.org/priorities/state-trends/), 23% of state agency respondents said their state's AI guidance is now required by law, up from 4% in 2024 ([field note](../../sources/notes/2026-10-30-setda-state-edtech-trends-2026.md)). Five examples, checked at the source (Ohio, North Carolina, and Tennessee on November 11, 2026; Florida and Maryland on December 12, 2026):
 
 - **Ohio** ([ORC 3301.24](https://codes.ohio.gov/ohio-revised-code/section-3301.24)): each school district, community school, and STEM school had to adopt a policy on AI use by July 1, 2026. Schools may adopt the state's model policy.
 - **North Carolina** ([S.L. 2026-41](https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-41.pdf), section 7.39):
@@ -142,8 +146,18 @@ Some states have turned AI guidance into law. In SETDA's [2026 State EdTech Tren
   - The Department of Public Instruction must keep a framework for evaluating generative AI tools on privacy, standards alignment, and accessibility, and publish the list of tools it has reviewed.
   - The Department must also set procurement guidance and qualified vendor lists that favor reviewed tools, and publish a list of every AI tool used in public school units.
 - **Tennessee** ([Public Chapter 1056](https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0545&GA=114), 2026): teachers in grades 6–12 must complete a department-approved AI course by August 1, 2028, or within two years of licensure, whichever is later.
+- **Florida** ([Rule 6A-1.0957](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957), a State Board of Education rule amended effective October 29, 2026): districts and charter schools must amend their internet safety policies by July 1, 2027. Among the requirements:
+  - Parents get notice of each approved AI instructional tool and choose whether to opt their child in, with a comparable non-AI alternative.
+  - AI instructional tools keep records of student interactions for at least 30 days, which parents can see.
+  - Agentic tools need adult supervision, a complete activity log, and a way to shut them off that does not depend on the vendor.
+  - Student data may not be sold, monetized, profiled, or commercially exploited to train commercial AI models, and AI meant to form companion or emotional relationships is barred.
+  - Districts review a tool's evidence of effectiveness before continuing to use it, and vendors disclose limitations and evaluations.
+  A separate rule, [6A-14.0719](https://www.flrules.org/gateway/ruleNo.asp?id=6A-14.0719), covers the Florida College System.
+- **Maryland** ([AI Ready Schools Act](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0720?ys=2026RS), Chapter 634 of 2026, effective June 1, 2026): the state education department must issue AI guidance and a rubric for evaluating tools; each local school system adopts an AI policy and names an AI coordinator.
 
-What it means for founders: a district with an AI-use policy will ask how your product fits it. In North Carolina, the state's review list and vendor lists are meant to steer districts toward reviewed tools. Before you sell in a state, find out whether it reviews AI tools, and on what criteria.
+**Federal preemption.** [Executive Order 14365](https://www.govinfo.gov/content/pkg/DCPD-202501186/html/DCPD-202501186.htm) (December 11, 2025) set up a Justice Department task force to challenge state AI laws and asked for a federal framework that preempts them, with carve-outs for child safety and for state procurement and use of AI (sections 3 and 8). The order preempts nothing by itself. The White House's [March 2026 recommendations](https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf) to Congress would leave generally applicable state child-protection laws and a state's rules for its own use of AI, including in public education, outside preemption. ScaleU's view: state rules for AI in schools, like those above, are the least likely to be preempted; an AI-specific child-safety law such as New York's is less clearly protected.
+
+What it means for founders: a district with an AI-use policy will ask how your product fits it. In North Carolina, the state's review list and vendor lists are meant to steer districts toward reviewed tools. Before you sell in a state, find out whether it reviews AI tools, and on what criteria. In Florida, build the opt-in, the 30-day interaction record, and the agent log and shutoff into the product before a district asks.
 
 ## Related guides
 
@@ -152,6 +166,7 @@ What it means for founders: a district with an AI-use policy will ask how your p
 - [Procurement guide](../selling/procurement-guide.md)
 - [AI risk and trust](../product/ai-risk-and-trust.md)
 - [Trust packet checklist](../templates/trust-packet-checklist.md)
+- [Field note: Edtech Insiders' 2027 outlook](../../sources/notes/2026-12-11-edtech-insiders-2027-outlook.md)
 
 ---
-*Facts checked 2026-10-30 against the linked primary sources, with an independent spot-check on 2026-11-11 of the COPPA amendment's effective and compliance dates and the FTC's COPPA FAQ; the Title II dates in 28 CFR 35.200, the interim final rule, and ADA.gov; the California, New York, and Illinois statutes; ORC 3301.24, S.L. 2026-41 section 7.39, and Tennessee's page for HB 545; the AI grant priority's effective date; and the Federal Register for a proposed FERPA rule (none found). Not rechecked on 2026-11-11: the FERPA regulations' text, the NDPA documents, the July 2025 guidance letter, and the Colorado row. The 23% figure is from SETDA's survey (page 11). Items labeled practitioner view are judgment, not data.*
+*Facts checked 2026-10-30 against the linked primary sources, with an independent spot-check on 2026-11-11 of the COPPA amendment's effective and compliance dates and the FTC's COPPA FAQ; the Title II dates in 28 CFR 35.200, the interim final rule, and ADA.gov; the California, New York, and Illinois statutes; ORC 3301.24, S.L. 2026-41 section 7.39, and Tennessee's page for HB 545; the AI grant priority's effective date; and the Federal Register for a proposed FERPA rule (none found). Not rechecked on 2026-11-11: the FERPA regulations' text, the NDPA documents, the July 2025 guidance letter, and the Colorado row. The 23% figure is from SETDA's survey (page 11). Items labeled practitioner view are judgment, not data. Added 2026-12-12 and checked that day at the source: Florida Rules 6A-1.0957 and 6A-14.0719, Maryland's AI Ready Schools Act and Educ. § 7-910, New York's S9051-B, Executive Order 14365, and the White House's March 2026 recommendations, with an independent recheck the same day. California's AB 1159 rests on a law firm's summary; the legislature's site refused automated access.*
