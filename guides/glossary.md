@@ -222,6 +222,8 @@ Jump to: [Numbers](#numbers) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](
 
 **OPM (online program manager).** A company that helps a university launch and run online degree programs, covering marketing, recruiting, and course production, traditionally for a share of tuition. See the [higher-ed landscape](market/highered-landscape.md) and [business models and pricing](business/business-models-and-pricing.md).
 
+**Outcomes-based contract.** A purchase contract in which part of the vendor's fee depends on a student result agreed in advance. See the [procurement guide](selling/procurement-guide.md#outcomes-based-contracts).
+
 ## P
 
 **PBC (public benefit corporation).** A for-profit corporation whose charter names a public benefit that directors must balance against stockholders' financial interests. Delaware's version is at [8 Del. C. § 362](https://delcode.delaware.gov/title8/c001/sc15/index.html). See [fundraising](business/fundraising.md).

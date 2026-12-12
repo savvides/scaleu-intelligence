@@ -18,7 +18,7 @@ The descriptions below are practitioner estimates unless a source is linked. Pub
 | B2B2C | Employer, institution, or sponsor pays; learner uses | Per-member or per-enrollment fee, often with minimums | The payer measures usage and the learners never show up |
 | Revenue share (OPM-style) | University, from tuition | Long contracts with a percentage of program tuition | Regulation, long payback, and university resentment of the split |
 | Usage-based | Institution or developer | Per session, per minute of tutoring, per assessment, per API call | Public budgets need a fixed number before the year starts |
-| Outcome-based | Institution or employer | Fee tied to a result, such as completion, placement, or retained students | Attribution disputes; you fund the work and wait to be paid |
+| Outcome-based | Institution or employer | Fee tied to a result, such as completion, placement, or retained students; K-12 districts now write [outcomes-based contracts](../selling/procurement-guide.md#outcomes-based-contracts) | Attribution disputes; you fund the work and wait to be paid |
 | Services and implementation | Institution | One-time or annual fee for onboarding, training, integration | Low margin; free services hide the true cost of a customer |
 
 ## Published reference points
