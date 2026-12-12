@@ -2,6 +2,15 @@
 
 Release dates describe library snapshots, not new factual review dates for the source material. See [releases](https://github.com/savvides/scaleu-intelligence/releases) for downloads and [commit history](https://github.com/savvides/scaleu-intelligence/commits/main/) for edits between releases.
 
+## 3.1.0 · 2026-12-12
+
+- Added a [field note](sources/notes/2026-12-11-edtech-insiders-2027-outlook.md) on Edtech Insiders' December 11, 2026 webinar, *Edtech in Review: The Headlines That Shaped 2026 and What's Coming in 2027*. Each speaker claim is marked checked, corrected, or not verified, and the panel's predictions are recorded for December 2027. The transcript is not published.
+- [AI risk and trust](guides/product/ai-risk-and-trust.md) adds SCALE's November 2026 evidence review (52 causal studies, up from 20), a study finding that a teacher AI tool harmed students of lower-performing teachers, the NSSA brief on how little students use AI tutors on their own, and New York's 2026 companion-chatbot law, whose definition reaches AI tutors.
+- [K-12 regulation](guides/market/k12-regulatory.md) adds Florida's State Board rule on AI in schools, Maryland's AI Ready Schools Act and accessibility statute, the federal push to preempt state AI laws, California's AB 1159 (from a secondary source), and new 2027 dates.
+- [Procurement](guides/selling/procurement-guide.md) adds a section on outcomes-based contracts, linked from pricing, the evidence roadmap, and the glossary. [Vendor review readiness](guides/selling/vendor-review-readiness.md) adds Maryland's vendor accessibility liability and its temporary exemption for AI learning tools. Smaller additions: Cobalt Collective in the [evidence roadmap](guides/evidence/evidence-roadmap.md), England's EdTech Evidence Board pilot and Singapore's Rapid Research Fund in [international markets](guides/market/international-markets.md), and a caveat on the "one college a week" figure in the [higher-ed landscape](guides/market/highered-landscape.md).
+
+Known limits: new facts were checked at their sources on 2026-12-12 by the drafter and rechecked the same day by an independent reviewer, whose corrections are applied. California's AB 1159 rests on a law firm's summary because the legislature's site refused automated access. The Sierra Leone technical report, the full Sungu paper, and the World Economic Forum page were not opened. Speaker attribution was reconstructed from the host's hand-offs; the transcript has no speaker labels. Two speakers' companies sponsored the webinar.
+
 ## 3.0.0 · 2026-11-11
 
 This release rebuilds the guides around the decisions a founder makes and closes the gaps.
